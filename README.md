@@ -3,7 +3,7 @@
 
 **Student Name:** Sai Sandeep Puli<br>
 **Course:** CIS 5523 – Applied AI Solutions for Business and Technology<br>
-**Instructor:** Hoiwah Fong
+**Instructor:** Hoiwah Fong<br>
 **University:** Southwest Baptist University<br>
 **Semester:** Fall 2026<br>
 
